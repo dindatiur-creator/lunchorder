@@ -1,0 +1,1451 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="id"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Lunch Order | PT Kanan Kiri Mediaworks&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">    </span></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- CUSTOM TAILWIND-STYLE CSS --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-primary: #FF8C00;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-secondary: #E91E63;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--color-tertiary: #9C27B0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--font-family: 'Poppins', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>* {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: var(--font-family);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f3f4f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #1f2937;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Gradients */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bg-gradient-brand {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #FF8C00 0%, #E91E63 50%, #9C27B0 100%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.bg-gradient-soft {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, rgba(255,140,0,0.1) 0%, rgba(233,30,99,0.1) 100%);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.text-gradient {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(to right, #FF8C00, #E91E63);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-background-clip: text;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>-webkit-text-fill-color: transparent;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Layout Utilities */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.min-h-screen { min-height: 100vh; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.flex { display: flex; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.flex-col { flex-direction: column; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.items-center { align-items: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.justify-center { justify-content: center; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.justify-between { justify-content: space-between; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.hidden { display: none !important; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.block { display: block; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.grid { display: grid; }</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Spacing */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.p-4 { padding: 1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.p-6 { padding: 1.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.p-8 { padding: 2rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.m-4 { margin: 1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mb-2 { margin-bottom: 0.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mb-4 { margin-bottom: 1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mb-6 { margin-bottom: 1.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mt-4 { margin-top: 1rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mt-6 { margin-top: 1.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mr-2 { margin-right: 0.5rem; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mx-auto { margin-left: auto; margin-right: auto; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Components */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.3s ease, box-shadow 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card-hover:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-5px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-field {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>outline: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-field:focus {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: var(--color-secondary);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 0 0 3px rgba(233, 30, 99, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: all 0.3s;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: inherit;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: inline-flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, #FF8C00 0%, #E91E63 100%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px -1px rgba(233, 30, 99, 0.3);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-primary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>opacity: 0.9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(-1px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 15px -3px rgba(233, 30, 99, 0.4);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f3f4f6;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #374151;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #d1d5db;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-secondary:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-success { background-color: #10B981; color: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-danger { background-color: #EF4444; color: white; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn-info { background-color: #3B82F6; color: white; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Navbar */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.navbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: sticky;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 50;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Animations */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes fadeIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { opacity: 0; transform: translateY(10px); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { opacity: 1; transform: translateY(0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.animate-fade-in {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.5s ease-out forwards;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>@keyframes slideIn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>from { transform: translateX(-100%); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>to { transform: translateX(0); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Table */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.table-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-x: auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 0.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>table {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-collapse: collapse;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: left;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>th {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f9fafb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.75rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #374151;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 0.05em;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>td {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1rem 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.875rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: #4b5563;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>tr:hover td {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f9fafb;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Status Badges */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0.25rem 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 9999px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.75rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: 600;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-green { background-color: #d1fae5; color: #065f46; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-red { background-color: #fee2e2; color: #991b1b; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-yellow { background-color: #fef3c7; color: #92400e; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.badge-blue { background-color: #dbeafe; color: #1e40af; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Modal */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-overlay {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 0; left: 0; right: 0; bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: rgba(0,0,0,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>backdrop-filter: blur(4px);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.modal-content {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 90%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 500px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-height: 90vh;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow-y: auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>animation: fadeIn 0.3s ease;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Responsive Grid */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>@media (min-width: 768px) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.md\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.md\:flex-row { flex-direction: row; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Toggle Switch */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.toggle-checkbox:checked {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-color: #E91E63;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.toggle-checkbox:checked + .toggle-label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #E91E63;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Custom Scrollbar */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-track {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f1f1f1;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #c1c1c1;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>::-webkit-scrollbar-thumb:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #a8a8a8;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* Stats Card */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>overflow: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.stat-card::after {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: -50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: -50%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 200%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>height: 200%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, rgba(255,255,255,0) 60%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: rotate(45deg);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ================= LOGIN VIEW ================= --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="loginView" class="min-h-screen flex flex-col items-center justify-center bg-gradient-brand p-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card w-full max-w-md animate-fade-in text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-20 h-20 bg-gradient-brand rounded-full flex items-center justify-center text-white text-3xl font-bold mx-auto mb-4 shadow-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>KK &lt;span style="font-size: 1.2rem; margin-left: 4px;"&gt;🍽️&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;h1 class="text-2xl font-bold text-gray-800"&gt;PT Kanan Kiri Mediaworks&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-500"&gt;Lunch Ordering System&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="loginForm" onsubmit="handleLogin(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-4 text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;Email Address&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="email" id="loginEmail" class="input-field" placeholder="name@kanankiricreative.com" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-gray-400 mt-1"&gt;*Must use @kanankiricreative.com domain&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-6 text-left"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium text-gray-700 mb-1"&gt;Password&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="password" id="loginPassword" class="input-field" placeholder="••••••" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button type="submit" class="btn btn-primary w-full text-lg py-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>Sign In</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mt-6 pt-6 border-t border-gray-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-xs text-gray-400 mb-2"&gt;Demo Accounts:&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 gap-2 text-xs text-gray-500"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-50 p-2 rounded"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="font-bold"&gt;Admin:&lt;/span&gt; dindatiur@kanankiricreative.com / 123456</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-50 p-2 rounded"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="font-bold"&gt;Employee:&lt;/span&gt; budi@kanankiricreative.com / 123456</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ================= MAIN APPLICATION (Hidden by default) ================= --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="appView" class="hidden min-h-screen flex flex-col"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Navbar --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;nav class="navbar flex justify-between items-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-10 h-10 bg-gradient-brand rounded-lg flex items-center justify-center text-white font-bold shadow-md"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>KK</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h1 class="font-bold text-gray-800 leading-tight"&gt;Lunch Order&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xs text-gray-500"&gt;PT Kanan Kiri Mediaworks&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex items-center gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-right hidden md:block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p id="userNameDisplay" class="text-sm font-bold text-gray-800"&gt;User Name&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p id="userRoleDisplay" class="text-xs text-gray-500"&gt;Role&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="logout()" class="text-gray-400 hover:text-red-500 transition-colors"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-sign-out-alt text-xl"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/nav&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Content Area --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;main class="flex-1 p-4 md:p-8 max-w-7xl mx-auto w-full"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- EMPLOYEE VIEW --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="employeeView" class="hidden animate-fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-6"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                    </span></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Order Form --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="card mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex justify-between items-start mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;h2 class="text-xl font-bold text-gray-800"&gt;Lunch for Tomorrow&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-gray-500" id="tomorrowDateDisplay"&gt;Loading date...&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div id="cutoffTimer" class="text-right"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span class="text-xs text-gray-400 block"&gt;Cutoff Time&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span class="font-bold text-red-500"&gt;16:00 WIB&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="orderFormContainer"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="mb-6 p-4 bg-blue-50 rounded-lg border border-blue-100 flex items-start gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;i class="fas fa-info-circle text-blue-500 mt-1"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;p class="text-sm text-blue-700"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>Please submit your lunch preference before 16:00 WIB.<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>After cutoff time, the form will be locked for tomorrow's order.</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;form id="lunchOrderForm" onsubmit="handleOrderSubmit(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;label class="block text-sm font-medium text-gray-700 mb-3"&gt;Will you join lunch tomorrow?&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;div class="grid grid-cols-2 gap-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;label class="cursor-pointer relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;input type="radio" name="willEat" value="true" class="peer sr-only" checked onchange="togglePreference(true)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;div class="p-4 rounded-xl border-2 border-gray-200 peer-checked:border-green-500 peer-checked:bg-green-50 transition-all text-center hover:bg-gray-50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                    </span>&lt;i class="fas fa-check-circle text-2xl mb-2 text-gray-300 peer-checked:text-green-500"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                    </span>&lt;div class="font-bold text-gray-700 peer-checked:text-green-700"&gt;Yes, I'll Eat&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;label class="cursor-pointer relative"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;input type="radio" name="willEat" value="false" class="peer sr-only" onchange="togglePreference(false)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;div class="p-4 rounded-xl border-2 border-gray-200 peer-checked:border-red-500 peer-checked:bg-red-50 transition-all text-center hover:bg-gray-50"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                    </span>&lt;i class="fas fa-times-circle text-2xl mb-2 text-gray-300 peer-checked:text-red-500"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                    </span>&lt;div class="font-bold text-gray-700 peer-checked:text-red-700"&gt;No, Skip&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div id="preferenceSection" class="mb-6 animate-fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;label class="block text-sm font-medium text-gray-700 mb-2"&gt;Preference&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;select id="preference" class="input-field bg-white"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;option value="Normal"&gt;Normal&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;option value="Tidak Pedas"&gt;Tidak Pedas (No Spicy)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                            </span>&lt;option value="Vegetarian"&gt;Vegetarian&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;div class="mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;label class="block text-sm font-medium text-gray-700 mb-2"&gt;Allergy Notes (Optional)&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;textarea id="allergy" rows="2" class="input-field" placeholder="e.g., Shrimp, Nuts..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;button type="submit" class="btn btn-primary w-full py-3 text-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>Submit Order</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;!-- Status Message (Shown after submit or cutoff) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="orderStatusMessage" class="hidden text-center py-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div id="statusIcon" class="text-6xl mb-4"&gt;✅&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 id="statusTitle" class="text-2xl font-bold mb-2"&gt;Order Submitted!&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="statusDesc" class="text-gray-500 mb-6"&gt;You have successfully ordered for tomorrow.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button onclick="resetOrderForm()" class="btn btn-secondary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;i class="fas fa-edit mr-2"&gt;&lt;/i&gt; Change Order</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Sidebar Info --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="md:col-span-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- User Info Card --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="card mb-6 bg-gradient-soft border-none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="font-bold text-gray-800 mb-4"&gt;My Profile&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="space-y-3 text-sm"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="flex justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span class="text-gray-500"&gt;Department&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span id="empDept" class="font-semibold"&gt;-&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="flex justify-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span class="text-gray-500"&gt;Location&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;span id="empLoc" class="font-semibold"&gt;-&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- History Card --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 class="font-bold text-gray-800 mb-4"&gt;Recent History (30 Days)&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div id="historyList" class="space-y-3 max-h-96 overflow-y-auto pr-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;!-- History items injected here --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;div class="text-center text-gray-400 py-4 text-sm"&gt;No history found&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;!-- ADMIN VIEW --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="adminView" class="hidden animate-fade-in"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Tabs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex gap-4 mb-6 border-b border-gray-200"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="switchAdminTab('dashboard')" id="tab-dashboard" class="pb-3 px-2 font-semibold text-gray-800 border-b-2 border-transparent hover:text-pink-600 transition-colors admin-tab active-tab"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>Order Dashboard</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="switchAdminTab('users')" id="tab-users" class="pb-3 px-2 font-semibold text-gray-500 border-b-2 border-transparent hover:text-pink-600 transition-colors admin-tab"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>User Management</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- DASHBOARD TAB --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="adminDashboard" class="block"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Stats Row --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="stat-card bg-gradient-to-br from-green-400 to-green-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-green-100 text-sm font-medium"&gt;Total YES&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-3xl font-bold" id="statYes"&gt;0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="stat-card bg-gradient-to-br from-red-400 to-red-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-red-100 text-sm font-medium"&gt;Total NO&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-3xl font-bold" id="statNo"&gt;0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="stat-card bg-gradient-to-br from-yellow-400 to-yellow-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-yellow-100 text-sm font-medium"&gt;Not Filled&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-3xl font-bold" id="statPending"&gt;0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="stat-card bg-gradient-to-br from-blue-400 to-blue-600"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="relative z-10"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p class="text-blue-100 text-sm font-medium"&gt;Total Employees&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;h3 class="text-3xl font-bold" id="statTotal"&gt;0&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Controls --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex flex-col md:flex-row gap-4 justify-between items-center mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2 w-full md:w-auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;input type="date" id="adminDateFilter" class="input-field" onchange="renderAdminDashboard()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;select id="adminDeptFilter" class="input-field" onchange="renderAdminDashboard()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value=""&gt;All Departments&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="Creative"&gt;Creative&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="Tech"&gt;Tech&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="HR"&gt;HR&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="Finance"&gt;Finance&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="Marketing"&gt;Marketing&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;option value="Operations"&gt;Operations&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="flex gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button onclick="openVendorModal()" class="btn btn-primary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;i class="fas fa-paper-plane mr-2"&gt;&lt;/i&gt; Send to Vendor</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Sub Tabs --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex gap-2 mb-4 border-b border-gray-100 pb-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="setOrderSubTab('all')" class="px-3 py-1 rounded-full text-sm font-medium bg-gray-100 text-gray-600 hover:bg-gray-200 order-subtab active" data-filter="all"&gt;All&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="setOrderSubTab('yes')" class="px-3 py-1 rounded-full text-sm font-medium text-gray-600 hover:bg-green-50 hover:text-green-600 order-subtab" data-filter="yes"&gt;YES&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="setOrderSubTab('no')" class="px-3 py-1 rounded-full text-sm font-medium text-gray-600 hover:bg-red-50 hover:text-red-600 order-subtab" data-filter="no"&gt;NO&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="table-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Employee&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Dept&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Location&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Status&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Preference&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Allergy&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Submitted&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Action&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tbody id="adminOrderTable"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!-- Rows injected via JS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- USER MANAGEMENT TAB --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="adminUsers" class="hidden"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="flex justify-between items-center mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h2 class="text-xl font-bold"&gt;Employee Management&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="openUserModal()" class="btn btn-primary"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-plus mr-2"&gt;&lt;/i&gt; Add Employee</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;input type="text" id="userSearch" placeholder="Search employees..." class="input-field" onkeyup="renderUserTable()"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="table-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Name&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Email&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Department&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Location&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Role&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Status&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                        </span>&lt;th&gt;Actions&lt;/th&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/thead&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;tbody id="userTableBody"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;!-- Rows injected via JS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/tbody&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/table&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/main&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ================= MODALS ================= --&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Edit Order Modal (Admin) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="editOrderModal" class="modal-overlay hidden" onclick="if(event.target === this) closeModal('editOrderModal')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-xl font-bold mb-4"&gt;Edit Order&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="editOrderForm" onsubmit="saveOrderEdit(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="hidden" id="editOrderId"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium mb-1"&gt;Employee&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="editOrderUserName" class="input-field bg-gray-100" disabled&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium mb-1"&gt;Status&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;select id="editOrderStatus" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;option value="true"&gt;Yes (Eat)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;option value="false"&gt;No (Skip)&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium mb-1"&gt;Preference&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;select id="editOrderPref" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;option value="Normal"&gt;Normal&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;option value="Tidak Pedas"&gt;Tidak Pedas&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;option value="Vegetarian"&gt;Vegetarian&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium mb-1"&gt;Allergy&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;input type="text" id="editOrderAllergy" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label class="block text-sm font-medium mb-1"&gt;Reason for Change &lt;span class="text-red-500"&gt;*&lt;/span&gt;&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;textarea id="editOrderReason" class="input-field" required placeholder="Audit trail reason..."&gt;&lt;/textarea&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex justify-end gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="button" onclick="closeModal('editOrderModal')" class="btn btn-secondary"&gt;Cancel&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="submit" class="btn btn-primary"&gt;Save Changes&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- User Modal (Add/Edit) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="userModal" class="modal-overlay hidden" onclick="if(event.target === this) closeModal('userModal')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 id="userModalTitle" class="text-xl font-bold mb-4"&gt;Add Employee&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;form id="userForm" onsubmit="saveUser(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="hidden" id="editUserId"&gt;</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Full Name&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="userName" class="input-field" required&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Email&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="email" id="userEmail" class="input-field" required placeholder="@kanankiricreative.com"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Department&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="userDept" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Creative"&gt;Creative&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Tech"&gt;Tech&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="HR"&gt;HR&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Finance"&gt;Finance&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Marketing"&gt;Marketing&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Operations"&gt;Operations&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Location&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="userLoc" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Jakarta"&gt;Jakarta&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Bandung"&gt;Bandung&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Surabaya"&gt;Surabaya&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="Remote"&gt;Remote&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Role&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;select id="userRole" class="input-field"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="employee"&gt;Employee&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;option value="admin"&gt;Admin&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;label class="block text-sm font-medium mb-1"&gt;Password&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;input type="text" id="userPassword" class="input-field" placeholder="Default: 123456"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex justify-end gap-2 mt-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="button" onclick="closeModal('userModal')" class="btn btn-secondary"&gt;Cancel&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button type="submit" class="btn btn-primary"&gt;Save Employee&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/form&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Vendor Modal --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="vendorModal" class="modal-overlay hidden" onclick="if(event.target === this) closeModal('vendorModal')"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="modal-content" style="max-width: 600px;"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3 class="text-xl font-bold mb-2"&gt;Vendor Summary&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="text-sm text-gray-500 mb-4" id="vendorDateDisplay"&gt;&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="grid grid-cols-3 gap-4 mb-6"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-center p-3 bg-green-50 rounded-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold text-green-600" id="vendorTotalYes"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs text-green-800"&gt;Total YES&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-center p-3 bg-yellow-50 rounded-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold text-yellow-600" id="vendorNoSpicy"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs text-yellow-800"&gt;No Spicy&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-center p-3 bg-purple-50 rounded-lg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-2xl font-bold text-purple-600" id="vendorVeg"&gt;0&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="text-xs text-purple-800"&gt;Vegetarian&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;label class="block text-sm font-medium mb-2"&gt;Generated Text:&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;textarea id="vendorText" class="input-field font-mono text-sm bg-gray-50 mb-4" rows="6" readonly&gt;&lt;/textarea&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex gap-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="copyVendorText()" class="btn btn-secondary flex-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-copy mr-2"&gt;&lt;/i&gt; Copy to Clipboard</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;a id="mailtoLink" href="#" class="btn btn-info flex-1 text-center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-envelope mr-2"&gt;&lt;/i&gt; Open Email Client</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="exportCSV()" class="btn btn-primary flex-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;i class="fas fa-file-csv mr-2"&gt;&lt;/i&gt; Export CSV</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Toast Notification --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div id="toast" class="fixed bottom-5 right-5 bg-gray-800 text-white px-6 py-3 rounded-lg shadow-lg transform translate-y-20 transition-transform duration-300 z-50 flex items-center gap-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;i class="fas fa-check-circle text-green-400"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;span id="toastMsg"&gt;Operation successful&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- ================= JAVASCRIPT LOGIC ================= --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- DATA &amp; STATE MANAGEMENT ---</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize Data if empty</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const initData = () =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!localStorage.getItem('kk_users')) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const defaultUsers = [</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>id: 'u1',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>name: 'Dinda Tiur',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>email: 'dindatiur@kanankiricreative.com',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>password: '123456',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>department: 'HR',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>location: 'Jakarta',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>role: 'admin',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>isActive: true,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>createdAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>id: 'u2',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>name: 'Budi Santoso',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>email: 'budi@kanankiricreative.com',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>password: '123456',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>department: 'Tech',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>location: 'Bandung',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>role: 'employee',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>isActive: true,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>createdAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>},</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>{</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>id: 'u3',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>name: 'Ani Wijaya',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>email: 'ani@kanankiricreative.com',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>password: '123456',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>department: 'Creative',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>location: 'Jakarta',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>role: 'employee',</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>isActive: true,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>createdAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>];</p>
+<p class="p1"><span class="Apple-converted-space">                </span>localStorage.setItem('kk_users', JSON.stringify(defaultUsers));</p>
+<p class="p1"><span class="Apple-converted-space">                </span>localStorage.setItem('kk_orders', JSON.stringify([]));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>const getUsers = () =&gt; JSON.parse(localStorage.getItem('kk_users') || '[]');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const getOrders = () =&gt; JSON.parse(localStorage.getItem('kk_orders') || '[]');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const saveUsers = (users) =&gt; localStorage.setItem('kk_users', JSON.stringify(users));</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const saveOrders = (orders) =&gt; localStorage.setItem('kk_orders', JSON.stringify(orders));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentUser = null;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentAdminTab = 'dashboard';</p>
+<p class="p1"><span class="Apple-converted-space">        </span>let currentOrderFilter = 'all';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- AUTHENTICATION ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function handleLogin(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const email = document.getElementById('loginEmail').value.trim().toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const password = document.getElementById('loginPassword').value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Domain validation</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!email.endsWith('@kanankiricreative.com')) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast('Invalid domain. Use @kanankiricreative.com', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const user = users.find(u =&gt; u.email === email &amp;&amp; u.password === password &amp;&amp; u.isActive);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (user) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>currentUser = user;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('loginView').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('appView').classList.remove('hidden');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Update UI</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('userNameDisplay').textContent = user.name;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('userRoleDisplay').textContent = user.role === 'admin' ? 'Administrator' : 'Employee';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (user.role === 'admin') {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('adminView').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('employeeView').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>renderAdminDashboard();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('employeeView').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>document.getElementById('adminView').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>initEmployeeView();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast(`Welcome, ${user.name}!`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast('Invalid credentials or inactive account', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function logout() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentUser = null;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('appView').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loginView').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('loginForm').reset();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- EMPLOYEE VIEW LOGIC ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function initEmployeeView() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Set tomorrow's date</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tomorrow = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tomorrow.setDate(tomorrow.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('tomorrowDateDisplay').textContent = tomorrow.toLocaleDateString('id-ID', options);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Set profile info</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('empDept').textContent = currentUser.department;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('empLoc').textContent = currentUser.location;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>checkExistingOrder();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderHistory();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function checkExistingOrder() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tomorrow = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tomorrow.setDate(tomorrow.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateStr = tomorrow.toISOString().split('T')[0];</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const existingOrder = orders.find(o =&gt; o.userId === currentUser.id &amp;&amp; o.date === dateStr);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const now = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const cutoff = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cutoff.setHours(16, 0, 0, 0); // 16:00 WIB (assuming server time is WIB or we adjust)</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Simple check: if current time &gt; 16:00, cutoff is passed for today (for tomorrow's lunch)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Logic: If now is today after 16:00, tomorrow's order is locked.</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// But usually cutoff is "Today 16:00 for Tomorrow's lunch".</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const isCutoffPassed = now.getHours() &gt;= 16;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const formContainer = document.getElementById('orderFormContainer');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusMsg = document.getElementById('orderStatusMessage');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusTitle = document.getElementById('statusTitle');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusDesc = document.getElementById('statusDesc');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusIcon = document.getElementById('statusIcon');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (isCutoffPassed &amp;&amp; !existingOrder) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>formContainer.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusMsg.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusIcon.textContent = '⏰';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusTitle.textContent = 'Cutoff Time Passed';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusDesc.textContent = 'You missed the 16:00 WIB deadline for tomorrow\'s lunch.';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusTitle.className = 'text-2xl font-bold mb-2 text-red-500';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (existingOrder) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>formContainer.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusMsg.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (existingOrder.willEat) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusIcon.textContent = '🍱';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusTitle.textContent = 'You are joining!';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusDesc.innerHTML = `Preference: &lt;b&gt;${existingOrder.preference}&lt;/b&gt;&lt;br&gt;Allergy: ${existingOrder.allergy || '-'}`;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusTitle.className = 'text-2xl font-bold mb-2 text-green-600';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusIcon.textContent = '❌';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusTitle.textContent = 'You skipped lunch';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusDesc.textContent = 'See you tomorrow!';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>statusTitle.className = 'text-2xl font-bold mb-2 text-gray-600';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>formContainer.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusMsg.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function togglePreference(isYes) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const section = document.getElementById('preferenceSection');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (isYes) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>section.classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>section.classList.add('animate-fade-in');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>section.classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function handleOrderSubmit(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const willEat = document.querySelector('input[name="willEat"]:checked').value === 'true';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const preference = willEat ? document.getElementById('preference').value : 'N/A';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const allergy = document.getElementById('allergy').value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tomorrow = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tomorrow.setDate(tomorrow.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateStr = tomorrow.toISOString().split('T')[0];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Remove existing order for this date if any (shouldn't happen due to UI checks, but safety first)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const filteredOrders = orders.filter(o =&gt; !(o.userId === currentUser.id &amp;&amp; o.date === dateStr));</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const newOrder = {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>id: 'ord_' + Date.now(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>userId: currentUser.id,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>date: dateStr,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>willEat: willEat,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>preference: preference,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>allergy: allergy,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>submittedAt: new Date().toISOString(),</p>
+<p class="p1"><span class="Apple-converted-space">                </span>updatedAt: null,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>updatedBy: null,</p>
+<p class="p1"><span class="Apple-converted-space">                </span>updateReason: null</p>
+<p class="p1"><span class="Apple-converted-space">            </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>filteredOrders.push(newOrder);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveOrders(filteredOrders);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast('Order submitted successfully!');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>checkExistingOrder();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderHistory();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function resetOrderForm() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Only allow reset if before cutoff</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const now = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (now.getHours() &gt;= 16) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast('Cannot change order after 16:00 WIB', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tomorrow = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tomorrow.setDate(tomorrow.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateStr = tomorrow.toISOString().split('T')[0];</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let orders = getOrders();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>orders = orders.filter(o =&gt; !(o.userId === currentUser.id &amp;&amp; o.date === dateStr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveOrders(orders);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>checkExistingOrder();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderHistory();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderHistory() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const list = document.getElementById('historyList');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders()</p>
+<p class="p1"><span class="Apple-converted-space">                </span>.filter(o =&gt; o.userId === currentUser.id)</p>
+<p class="p1"><span class="Apple-converted-space">                </span>.sort((a, b) =&gt; new Date(b.date) - new Date(a.date))</p>
+<p class="p1"><span class="Apple-converted-space">                </span>.slice(0, 10); // Last 10 entries</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (orders.length === 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>list.innerHTML = '&lt;div class="text-center text-gray-400 py-4 text-sm"&gt;No history found&lt;/div&gt;';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>list.innerHTML = orders.map(o =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const dateObj = new Date(o.date);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const dateStr = dateObj.toLocaleDateString('id-ID', {day:'numeric', month:'short', year:'numeric'});</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const statusColor = o.willEat ? 'text-green-600 bg-green-50' : 'text-red-600 bg-red-50';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const statusText = o.willEat ? 'YES' : 'NO';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>return `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex justify-between items-center p-3 bg-gray-50 rounded-lg border border-gray-100"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="font-bold text-gray-700 text-sm"&gt;${dateStr}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="text-xs text-gray-500"&gt;${o.preference}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;span class="px-2 py-1 rounded text-xs font-bold ${statusColor}"&gt;${statusText}&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).join('');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- ADMIN VIEW LOGIC ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function switchAdminTab(tab) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentAdminTab = tab;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminDashboard').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('adminUsers').classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('tab-dashboard').classList.remove('active-tab', 'border-pink-500', 'text-pink-600');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('tab-users').classList.remove('active-tab', 'border-pink-500', 'text-pink-600');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(tab === 'dashboard' ? 'adminDashboard' : 'adminUsers').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const activeBtn = document.getElementById(tab === 'dashboard' ? 'tab-dashboard' : 'tab-users');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>activeBtn.classList.add('active-tab', 'border-pink-500', 'text-pink-600');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>activeBtn.classList.remove('text-gray-500');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'dashboard') renderAdminDashboard();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (tab === 'users') renderUserTable();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function setOrderSubTab(filter) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>currentOrderFilter = filter;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.order-subtab').forEach(btn =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (btn.dataset.filter === filter) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.classList.add('bg-gray-800', 'text-white');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.classList.remove('bg-gray-100', 'text-gray-600');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.classList.remove('bg-gray-800', 'text-white');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>btn.classList.add('bg-gray-100', 'text-gray-600');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderAdminDashboard();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderAdminDashboard() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateFilter = document.getElementById('adminDateFilter').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const deptFilter = document.getElementById('adminDeptFilter').value;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Default to tomorrow if no date selected</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const targetDate = dateFilter || (() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const t = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>t.setDate(t.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return t.toISOString().split('T')[0];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>})();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers().filter(u =&gt; u.isActive);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders().filter(o =&gt; o.date === targetDate);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Map orders to users</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const userOrders = users.map(u =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const order = orders.find(o =&gt; o.userId === u.id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return { ...u, order };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Filter by dept</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let filtered = userOrders;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (deptFilter) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>filtered = filtered.filter(u =&gt; u.department === deptFilter);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Filter by subtab</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (currentOrderFilter === 'yes') filtered = filtered.filter(u =&gt; u.order &amp;&amp; u.order.willEat);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (currentOrderFilter === 'no') filtered = filtered.filter(u =&gt; u.order &amp;&amp; !u.order.willEat);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Stats</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalYes = userOrders.filter(u =&gt; u.order &amp;&amp; u.order.willEat).length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalNo = userOrders.filter(u =&gt; u.order &amp;&amp; !u.order.willEat).length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalPending = userOrders.filter(u =&gt; !u.order).length;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statYes').textContent = totalYes;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statNo').textContent = totalNo;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statPending').textContent = totalPending;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('statTotal').textContent = users.length;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Table</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tbody = document.getElementById('adminOrderTable');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tbody.innerHTML = filtered.map(u =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const hasOrder = !!u.order;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const status = !hasOrder ? '&lt;span class="badge badge-yellow"&gt;Pending&lt;/span&gt;' :<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                               </span>u.order.willEat ? '&lt;span class="badge badge-green"&gt;YES&lt;/span&gt;' :<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                               </span>'&lt;span class="badge badge-red"&gt;NO&lt;/span&gt;';</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>return `</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="font-medium text-gray-900"&gt;${u.name}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="text-xs text-gray-500"&gt;${u.email}&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;${u.department}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;${u.location}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;${status}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;${hasOrder ? u.order.preference : '-'}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;${hasOrder ? u.order.allergy || '-' : '-'}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td class="text-xs"&gt;${hasOrder ? new Date(u.order.submittedAt).toLocaleString('id-ID') : '-'}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="openEditOrder('${u.id}', '${targetDate}')" class="text-blue-600 hover:text-blue-800 mr-2" title="Edit"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-edit"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>${hasOrder ? `</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="deleteOrder('${u.order.id}')" class="text-red-600 hover:text-red-800" title="Delete"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                                </span>&lt;i class="fas fa-trash"&gt;&lt;/i&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;` : ''}</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>`;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}).join('');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- ADMIN: USER MANAGEMENT ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function renderUserTable() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const search = document.getElementById('userSearch').value.toLowerCase();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers().filter(u =&gt;<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>u.isActive &amp;&amp; (u.name.toLowerCase().includes(search) || u.email.toLowerCase().includes(search))</p>
+<p class="p1"><span class="Apple-converted-space">            </span>);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const tbody = document.getElementById('userTableBody');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>tbody.innerHTML = users.map(u =&gt; `</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="font-medium"&gt;${u.name}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td class="text-xs"&gt;${u.email}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;${u.department}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;${u.location}&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;span class="badge ${u.role === 'admin' ? 'badge-purple' : 'badge-blue'}"&gt;${u.role}&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;&lt;span class="badge badge-green"&gt;Active&lt;/span&gt;&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="editUser('${u.id}')" class="text-blue-600 hover:text-blue-800 mr-2"&gt;&lt;i class="fas fa-edit"&gt;&lt;/i&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>&lt;button onclick="deleteUser('${u.id}')" class="text-red-600 hover:text-red-800"&gt;&lt;i class="fas fa-trash"&gt;&lt;/i&gt;&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/td&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/tr&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>`).join('');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openUserModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userModalTitle').textContent = 'Add Employee';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userForm').reset();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editUserId').value = '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userModal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function editUser(id) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const u = users.find(user =&gt; user.id === id);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!u) return;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userModalTitle').textContent = 'Edit Employee';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editUserId').value = u.id;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userName').value = u.name;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userEmail').value = u.email;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userDept').value = u.department;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userLoc').value = u.location;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userRole').value = u.role;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userPassword').value = u.password;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('userModal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveUser(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const id = document.getElementById('editUserId').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('userName').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const email = document.getElementById('userEmail').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dept = document.getElementById('userDept').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const loc = document.getElementById('userLoc').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const role = document.getElementById('userRole').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const password = document.getElementById('userPassword').value || '123456';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!email.endsWith('@kanankiricreative.com')) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast('Email must use @kanankiricreative.com domain', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let users = getUsers();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (id) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Edit</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const idx = users.findIndex(u =&gt; u.id === id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (idx !== -1) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>users[idx] = { ...users[idx], name, email, department: dept, location: loc, role, password };</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Add</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (users.find(u =&gt; u.email === email)) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>showToast('Email already exists', 'error');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>users.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>id: 'u_' + Date.now(),</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>name, email, password, department: dept, location: loc, role,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>isActive: true,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>createdAt: new Date().toISOString()</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveUsers(users);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>closeModal('userModal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderUserTable();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast(id ? 'Employee updated' : 'Employee added');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function deleteUser(id) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!confirm('Are you sure? This will soft delete the user.')) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let users = getUsers();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const idx = users.findIndex(u =&gt; u.id === id);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (idx !== -1) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>users[idx].isActive = false;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>saveUsers(users);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>renderUserTable();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>showToast('User deactivated');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- ADMIN: ORDER MANAGEMENT ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openEditOrder(userId, date) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const user = users.find(u =&gt; u.id === userId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const order = orders.find(o =&gt; o.userId === userId &amp;&amp; o.date === date);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderId').value = order ? order.id : 'new';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderUserName').value = user.name;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderStatus').value = order ? (order.willEat ? 'true' : 'false') : 'true';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderPref').value = order ? order.preference : 'Normal';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderAllergy').value = order ? order.allergy : '';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderReason').value = '';</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Store context for saving</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderForm').dataset.userId = userId;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderForm').dataset.date = date;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('editOrderModal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveOrderEdit(e) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orderId = document.getElementById('editOrderId').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const userId = document.getElementById('editOrderForm').dataset.userId;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const date = document.getElementById('editOrderForm').dataset.date;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const willEat = document.getElementById('editOrderStatus').value === 'true';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const preference = document.getElementById('editOrderPref').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const allergy = document.getElementById('editOrderAllergy').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const reason = document.getElementById('editOrderReason').value;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!reason) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert('Audit reason is required');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let orders = getOrders();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (orderId !== 'new') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Update existing</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const idx = orders.findIndex(o =&gt; o.id === orderId);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (idx !== -1) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>orders[idx] = {</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>...orders[idx],</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>willEat, preference, allergy,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>updatedAt: new Date().toISOString(),</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>updatedBy: currentUser.name,</p>
+<p class="p1"><span class="Apple-converted-space">                        </span>updateReason: reason</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>};</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Create new (if admin adds for user who hasn't filled)</p>
+<p class="p1"><span class="Apple-converted-space">                </span>orders.push({</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>id: 'ord_' + Date.now(),</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>userId, date, willEat, preference, allergy,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>submittedAt: new Date().toISOString(),</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>updatedAt: new Date().toISOString(),</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>updatedBy: currentUser.name,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>updateReason: reason</p>
+<p class="p1"><span class="Apple-converted-space">                </span>});</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveOrders(orders);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>closeModal('editOrderModal');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderAdminDashboard();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast('Order updated successfully');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function deleteOrder(orderId) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!confirm('Delete this order?')) return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let orders = getOrders().filter(o =&gt; o.id !== orderId);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>saveOrders(orders);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>renderAdminDashboard();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast('Order deleted');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- VENDOR INTEGRATION ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function openVendorModal() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateFilter = document.getElementById('adminDateFilter').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const targetDate = dateFilter || (() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const t = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>t.setDate(t.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return t.toISOString().split('T')[0];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>})();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorDateDisplay').textContent = `Date: ${targetDate}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders().filter(o =&gt; o.date === targetDate &amp;&amp; o.willEat);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const totalYes = orders.length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const noSpicy = orders.filter(o =&gt; o.preference === 'Tidak Pedas').length;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const veg = orders.filter(o =&gt; o.preference === 'Vegetarian').length;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorTotalYes').textContent = totalYes;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorNoSpicy').textContent = noSpicy;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorVeg').textContent = veg;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Generate Text</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const text = `ORDER LUNCH - PT Kanan Kiri Mediaworks</p>
+<p class="p1">Date: ${targetDate}</p>
+<p class="p1">Total: ${totalYes} pax</p>
+<p class="p2"><br></p>
+<p class="p1">Details:</p>
+<p class="p1">- Normal: ${totalYes - noSpicy - veg} pax</p>
+<p class="p1">- Tidak Pedas: ${noSpicy} pax</p>
+<p class="p1">- Vegetarian: ${veg} pax</p>
+<p class="p2"><br></p>
+<p class="p1">Notes: Please deliver to office by 12:00 PM.`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorText').value = text;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Mailto</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('mailtoLink').href = `mailto:vendor@example.com?subject=Lunch Order ${targetDate}&amp;body=${encodeURIComponent(text)}`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vendorModal').classList.remove('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function copyVendorText() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const copyText = document.getElementById("vendorText");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>copyText.select();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>copyText.setSelectionRange(0, 99999);<span class="Apple-converted-space"> </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>navigator.clipboard.writeText(copyText.value);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>showToast('Copied to clipboard!');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function exportCSV() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const dateFilter = document.getElementById('adminDateFilter').value;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const targetDate = dateFilter || (() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const t = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>t.setDate(t.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return t.toISOString().split('T')[0];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>})();</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const users = getUsers().filter(u =&gt; u.isActive);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const orders = getOrders().filter(o =&gt; o.date === targetDate);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let csvContent = "data:text/csv;charset=utf-8,";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>csvContent += "Name,Department,Location,Status,Preference,Allergy\n";</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>users.forEach(u =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const order = orders.find(o =&gt; o.userId === u.id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const row = [</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>u.name,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>u.department,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>u.location,</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>order ? (order.willEat ? 'YES' : 'NO') : 'PENDING',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>order ? order.preference : '',</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>order ? (order.allergy || '') : ''</p>
+<p class="p1"><span class="Apple-converted-space">                </span>].join(",");</p>
+<p class="p1"><span class="Apple-converted-space">                </span>csvContent += row + "\n";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const encodedUri = encodeURI(csvContent);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const link = document.createElement("a");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link.setAttribute("href", encodedUri);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link.setAttribute("download", `lunch_order_${targetDate}.csv`);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.appendChild(link);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>link.click();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.body.removeChild(link);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- UTILS ---</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function closeModal(id) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(id).classList.add('hidden');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function showToast(msg, type = 'success') {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const toast = document.getElementById('toast');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const toastMsg = document.getElementById('toastMsg');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const icon = toast.querySelector('i');</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toastMsg.textContent = msg;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (type === 'error') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon.className = 'fas fa-exclamation-circle text-red-400';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>icon.className = 'fas fa-check-circle text-green-400';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>toast.classList.remove('translate-y-20');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>setTimeout(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>toast.classList.add('translate-y-20');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}, 3000);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Initialize</p>
+<p class="p1"><span class="Apple-converted-space">        </span>initData();</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Set default date filter to tomorrow</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const tmr = new Date();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>tmr.setDate(tmr.getDate() + 1);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.getElementById('adminDateFilter').value = tmr.toISOString().split('T')[0];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
